@@ -20,3 +20,7 @@ The neural network (5 hidden units, learning rate 0.001) and the logistic regres
 | Neural network (5 hidden units, lr = 0.001) | 0.809 | 0.369 |
 
 Recall is the number of good wines that the model found.
+
+
+## Files
+The CSV File titled winequality-white.csv is the original dataset. The other CSV file titled wine_quality_white(with good variable (new target) is the CSV file with the new target variable that I created, just for reference, and the duplicate rows removed as well. 
